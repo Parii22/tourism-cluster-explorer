@@ -3,6 +3,8 @@
 
 An end-to-end unsupervised Machine Learning and Streamlit analytics project that groups **99 real-world Indian tourist destinations** using **Agglomerative Hierarchical Clustering (Ward linkage, Euclidean distance)** across four enriched quantitative dimensions.
 
+**Live Streamlit App:** [https://tourism-cluster-explorer-4pc9t8onf7aapeo2havduk.streamlit.app/](https://tourism-cluster-explorer-4pc9t8onf7aapeo2havduk.streamlit.app/)
+
 ---
 
 ## Technology Stack
@@ -55,8 +57,8 @@ Tourism-Cluster-Explorer/
 
 1. Clone the repository:
    ```bash
-   git clone <your-github-repo-url>
-   cd Tourism-Cluster-Explorer
+   git clone https://github.com/Parii22/tourism-cluster-explorer.git
+   cd tourism-cluster-explorer
    ```
 2. Create and activate a virtual environment:
    ```bash
@@ -91,6 +93,8 @@ streamlit run app.py
 ---
 
 ## Deploying to Streamlit Community Cloud
+
+**Live Deployment:** [https://tourism-cluster-explorer-4pc9t8onf7aapeo2havduk.streamlit.app/](https://tourism-cluster-explorer-4pc9t8onf7aapeo2havduk.streamlit.app/)
 
 1. Push this entire project directory to a public (or connected private) GitHub repository.
 2. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) with your GitHub account.
