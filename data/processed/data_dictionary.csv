@@ -1,0 +1,50 @@
+column_name,data_type,unit,measurement_type,source,calculation_or_definition,missing_count,valid_range_or_values
+original_index,int64,index,identifier,Primary Dataset (destinations_clean.csv),Original row identifier (Unnamed: 0) from data/raw/original_tourism_dataset.csv for full row traceability.,0,0..324
+destination_name,string,text,observed,Primary Dataset (destinations_clean.csv),Real attraction or tourist destination name preserved verbatim from the primary dataset.,0,Non-empty unique within city
+city,string,text,observed_standardized,Primary Dataset (destinations_clean.csv),"Standardized destination city/town name (Bangalore->Bengaluru, Mysore->Mysuru, New Delhi->Delhi).",0,Non-empty
+state,string,text,observed_standardized,Primary Dataset (destinations_clean.csv),Cleaned Indian State/UT name (fixed typo Maharastra->Maharashtra and mislabeled Porbandar state Uttar Pradesh->Gujarat).,0,16 Indian States/UTs
+zone,string,text,observed,Primary Dataset (destinations_clean.csv),"Geographical region of India (Northern, Western, Southern, Eastern, Central).",0,Categorical
+type,string,text,observed,Primary Dataset (destinations_clean.csv),"Attraction category (e.g., Temple, Fort, Museum, Palace, Park, Beach, Monument).",0,Categorical
+significance,string,text,observed,Primary Dataset (destinations_clean.csv),"Primary tourism significance tag (e.g., Historical, Religious, Cultural, Nature, Entertainment).",0,Categorical
+footfall_proxy,int64,Google reviews (count),proxy,Primary Dataset (reviews_lakhs * 100000),Popularity proxy derived as round(reviews_lakhs * 100000). Not verified physical visitor footfall.,0,1000..360000
+reviews_lakhs,float64,"lakhs (100,000 reviews)",observed,Primary Dataset (destinations_clean.csv),Original Google review count in lakhs preserved verbatim from the primary dataset.,0,0.01..3.60
+google_reviews_count,int64,reviews (count),derived,Primary Dataset (reviews_lakhs * 100000),Exact integer Google review count computed as round(reviews_lakhs * 100000).,0,1000..360000
+footfall_measurement_type,string,label,metadata,Pipeline Provenance,Explicitly flags footfall_proxy as a proxy measurement.,0,'proxy'
+footfall_source_methodology,string,text,metadata,Pipeline Provenance,Documents that Google review volume is used as a popularity proxy and not verified visitor footfall.,0,Descriptive text
+avg_daily_cost_inr,float64,INR / person / day,observed,Budget Your Trip (budgetyourtrip.com/india),"Traveller-reported average daily expenditure per person in Indian Rupees (accommodation, meals, local transport, sightseeing).",0,1458..7221
+avg_daily_cost_usd,float64,USD / person / day,observed,Budget Your Trip (budgetyourtrip.com/india),Traveller-reported average daily expenditure per person in US Dollars as published on Budget Your Trip.,0,16..78
+cost_measurement_type,string,label,metadata,Pipeline Provenance,Distinguishes city-level traveller aggregates from state-level aggregates.,0,observed_city_aggregate | observed_state_aggregate
+cost_match_level,string,label,metadata,Pipeline Provenance,Granularity of Budget Your Trip geographic match.,0,city_exact | metro_adjacent | state_fallback
+cost_source_location,string,text,metadata,Budget Your Trip,Matched Budget Your Trip city or state entity name.,0,Non-empty
+cost_source_url,string,URL,metadata,Budget Your Trip,Direct Budget Your Trip source URL used for cost extraction.,0,https://www.budgetyourtrip.com/india/...
+best_season_rating,float64,score (1-10),derived,MonthlyClimate (monthlyclimate.com/india/),"1-10 climate comfort rating: 1 + 9*(0.40*top3_comfort + 0.60*annual_comfort), where C_m = 0.55*T_m + 0.45*R_m from monthly mean/high temp and rainfall.",0,5.67..9.16
+best_season_top3_months,string,month names,derived,MonthlyClimate (monthlyclimate.com/india/),Top 3 calendar months ranked highest by monthly climate comfort index C_m.,0,Comma-separated months
+annual_mean_temp_c,float64,degrees Celsius,derived,MonthlyClimate (monthlyclimate.com/india/),12-month arithmetic mean of historical monthly mean temperatures.,0,11.48..28.34
+annual_rainfall_mm,float64,mm / year,derived,MonthlyClimate (monthlyclimate.com/india/),Sum of 12-month historical average monthly rainfall.,0,246..2595
+best_season_measurement_type,string,label,metadata,Pipeline Provenance,Indicates best_season_rating is calculated from historical climate normals.,0,'derived'
+climate_match_level,string,label,metadata,Pipeline Provenance,Granularity of MonthlyClimate station match.,0,city_exact | metro_adjacent
+climate_source_location,string,text,metadata,MonthlyClimate,Matched MonthlyClimate weather city name and distance note if adjacent.,0,Non-empty
+climate_source_url,string,URL,metadata,MonthlyClimate,Direct MonthlyClimate city page URL.,0,https://monthlyclimate.com/india/...
+distance_from_nearest_airport_km,float64,kilometres (km),derived,OurAirports + Wikipedia/Nominatim,Great-circle Haversine distance (R=6371 km) from destination lat/lon to nearest operational scheduled Indian commercial airport with IATA code.,0,4.33..198.75
+nearest_airport_name,string,text,observed,OurAirports (ourairports.com/data/),Official airport name from OurAirports for the closest scheduled commercial airport.,0,Non-empty
+nearest_airport_iata,string,IATA code,observed,OurAirports (ourairports.com/data/),3-letter IATA code of the nearest scheduled commercial airport.,0,3 uppercase letters
+nearest_airport_type,string,label,observed,OurAirports (ourairports.com/data/),OurAirports classification of the nearest airport.,0,large_airport | medium_airport | small_airport
+airport_distance_measurement_type,string,label,metadata,Pipeline Provenance,Indicates straight-line Haversine distance is mathematically derived from coordinates.,0,'derived'
+latitude,float64,decimal degrees (WGS84),observed,Wikipedia Geosearch API / OpenStreetMap Nominatim,Destination attraction WGS84 latitude.,0,9.93..34.12
+longitude,float64,decimal degrees (WGS84),observed,Wikipedia Geosearch API / OpenStreetMap Nominatim,Destination attraction WGS84 longitude.,0,69.60..88.40
+geo_source,string,text,metadata,Wikipedia / Nominatim,Exact Wikipedia article title or Nominatim query returning destination coordinates.,0,Non-empty
+geo_match_level,string,label,metadata,Pipeline Provenance,Indicates attraction-level coordinate match.,0,'attraction_exact'
+official_asi_visitors_2025_26,Int64,visitors (count),observed_context,Ministry of Tourism (data.tourism.gov.in Table 4.2.3),Verified FY 2025-26 total visitors (domestic + foreign) for Centrally Protected Ticketed ASI Monuments; NaN for non-ASI sites.,85,275110..5899414 (or NaN)
+official_asi_monument_match,string,text,metadata,Ministry of Tourism Table 4.2.3,Matched ASI monument name and circle in India Tourism Statistics 2026; NaN for non-ASI sites.,85,Text or NaN
+state_domestic_tourists_2025,int64,visits (count),observed_context,Ministry of Tourism (data.tourism.gov.in Table 4.1.2),"Official 2025 state/UT-level Domestic Tourist Visits (DTV); strictly supporting regional context, not attraction footfall.",0,>= 1183503
+state_foreign_tourists_2025,int64,visits (count),observed_context,Ministry of Tourism (data.tourism.gov.in Table 4.1.2),"Official 2025 state/UT-level Foreign Tourist Visits (FTV); strictly supporting regional context, not attraction footfall.",0,>= 15631
+time_needed_hrs,float64,hours,observed,Primary Dataset (destinations_clean.csv),Estimated visit duration in hours from the primary dataset.,0,0.5..6.0
+google_rating,float64,stars (1-5),observed,Primary Dataset (destinations_clean.csv),Average Google user rating out of 5 from the primary dataset.,0,3.7..4.9
+entrance_fee_inr,float64,INR,observed,Primary Dataset (destinations_clean.csv),Standard Indian visitor entry fee in INR from the primary dataset (0 if free).,0,0..2200
+establishment_year,float64,year (CE),observed,Primary Dataset (destinations_clean.csv),Historical year of construction/establishment; genuine missing values preserved as NaN.,12,Year or NaN
+weekly_off,string,weekday,observed,Primary Dataset (destinations_clean.csv),Weekly closed day if applicable; NaN indicates open daily or unrecorded in primary CSV.,84,Weekday or NaN
+dslr_allowed,string,Yes/No,observed,Primary Dataset (destinations_clean.csv),Whether DSLR photography is permitted according to the primary dataset.,0,Yes | No
+best_time_to_visit,string,time of day,observed,Primary Dataset (destinations_clean.csv),"Recommended time of day to visit from the primary dataset (Morning, Afternoon, Evening, All).",0,Categorical
+original_state,string,text,metadata,Primary Dataset (destinations_clean.csv),Unmodified state string from the raw CSV before typo/error correction.,0,Non-empty
+original_city,string,text,metadata,Primary Dataset (destinations_clean.csv),Unmodified city string from the raw CSV before standardization.,0,Non-empty
+cleaning_notes,string,text,metadata,Pipeline Provenance,Audit log of any state/city cleaning applied to the row ('No cleaning required' if untouched).,0,Text

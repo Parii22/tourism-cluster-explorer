@@ -1,0 +1,100 @@
+orig_idx,destination_name,city,state,lat,lon,geo_source,geo_match_level
+0,India Gate,Delhi,Delhi,28.61286389,77.22930556,Wikipedia:India Gate,attraction_exact
+1,Humayun's Tomb,Delhi,Delhi,28.59327778,77.25069444,Wikipedia:Humayun's tomb,attraction_exact
+2,Akshardham Temple,Delhi,Delhi,28.6125,77.27722222,Wikipedia:Swaminarayan Akshardham (Delhi),attraction_exact
+3,Waste to Wonder Park,Delhi,Delhi,28.592906,77.256924,Wikipedia:Waste to Wonder Park,attraction_exact
+4,Jantar Mantar,Delhi,Delhi,28.6271,77.2164,"Wikipedia:Jantar Mantar, New Delhi",attraction_exact
+5,Chandni Chowk,Delhi,Delhi,28.656,77.231,Wikipedia:Chandni Chowk,attraction_exact
+6,Lotus Temple,Delhi,Delhi,28.553328,77.258456,Wikipedia:Lotus Temple,attraction_exact
+7,Red Fort,Delhi,Delhi,28.65583333,77.24083333,Wikipedia:Red Fort,attraction_exact
+8,Agrasen ki Baoli,Delhi,Delhi,28.62611111,77.225,Wikipedia:Agrasen Ki Baoli,attraction_exact
+9,Sunder Nursery,Delhi,Delhi,28.596874,77.245339,Wikipedia:Sunder Nursery,attraction_exact
+10,Garden of Five Senses,Delhi,Delhi,28.513342,77.197993,Wikipedia:Garden of Five Senses,attraction_exact
+11,Lodhi Garden,Delhi,Delhi,28.5962998,77.2215497,"Nominatim:Lodhi Garden, Delhi, Delhi, India",attraction_exact
+12,National Gallery of Modern Art,Delhi,Delhi,28.6096334,77.2341764,"Nominatim:National Gallery of Modern Art, Delhi, Delhi, India",attraction_exact
+13,National Zoological Park ,Delhi,Delhi,28.6026948,77.247176,"Nominatim:National Zoological Park , Delhi, Delhi, India",attraction_exact
+14,Qutub Minar,Delhi,Delhi,28.524413,77.1854501,"Nominatim:Qutub Minar, Delhi, Delhi, India",attraction_exact
+15,National Science Centre,Delhi,Delhi,28.625457,77.1622651,"Nominatim:National Science Centre, Delhi, Delhi, India",attraction_exact
+16,Marine Drive,Mumbai,Maharashtra,18.9499377,72.8189652,"Nominatim:Marine Drive, Mumbai, Maharashtra, India",attraction_exact
+17,Gateway of India,Mumbai,Maharashtra,18.9219661,72.8345657,"Nominatim:Gateway of India, Mumbai, Maharashtra, India",attraction_exact
+18,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,Mumbai,Maharashtra,18.9269268,72.8326498,"Nominatim:Chhatrapati Shivaji Maharaj Vastu Sangrahalaya, Mumbai, Maharashtra, India",attraction_exact
+19,Sanjay Gandhi National Park,Mumbai,Maharashtra,19.2178263,72.917607,"Nominatim:Sanjay Gandhi National Park, Mumbai, Maharashtra, India",attraction_exact
+20,Siddhivinayak Temple,Mumbai,Maharashtra,19.0169609,72.8302949,"Nominatim:Siddhivinayak Temple, Mumbai, Maharashtra, India",attraction_exact
+21,Mahalaxmi Temple,Mumbai,Maharashtra,18.98333333,72.8,"Wikipedia:Mahalaxmi, Mumbai",attraction_exact
+22,Haji Ali Dargah,Mumbai,Maharashtra,18.9828229,72.8089926,"Nominatim:Haji Ali Dargah, Mumbai, Maharashtra, India",attraction_exact
+23,Chowpatty Beach,Mumbai,Maharashtra,18.954359,72.8128787,"Nominatim:Chowpatty Beach, Mumbai, Maharashtra, India",attraction_exact
+24,Essel World,Mumbai,Maharashtra,19.232,72.806,Wikipedia:EsselWorld,attraction_exact
+25,Elephanta Caves,Mumbai,Maharashtra,18.96333333,72.93138889,Wikipedia:Elephanta Caves,attraction_exact
+27,Bangalore Palace,Bangalore,Karnataka,12.9985954,77.5920086,"Nominatim:Bangalore Palace, Bangalore, Karnataka, India",attraction_exact
+28,Lalbagh Botanical Garden,Bangalore,Karnataka,12.95,77.59,Wikipedia:Lal Bagh,attraction_exact
+29,Cubbon Park,Bangalore,Karnataka,12.975,77.59333333,Wikipedia:Cubbon Park,attraction_exact
+30,Vidhana Soudha,Bangalore,Karnataka,12.9796,77.5906,Wikipedia:Vidhana Soudha,attraction_exact
+31,ISKCON Temple Bangalore,Bangalore,Karnataka,13.00981,77.55109,"Wikipedia:ISKCON Temple, Bengaluru",attraction_exact
+32,Charminar,Hyderabad,Telangana,17.36163,78.47467,Wikipedia:Charminar,attraction_exact
+33,Golconda Fort,Hyderabad,Telangana,17.38305556,78.40111111,Wikipedia:Golconda,attraction_exact
+34,Hussain Sagar Lake,Hyderabad,Telangana,17.4229113,78.475421,"Nominatim:Hussain Sagar Lake, Hyderabad, Telangana, India",attraction_exact
+35,Ramoji Film City,Hyderabad,Telangana,17.2521371,78.6798167,"Nominatim:Ramoji Film City, Hyderabad, Telangana, India",attraction_exact
+36,Salar Jung Museum,Hyderabad,Telangana,17.371392,78.4801498,"Nominatim:Salar Jung Museum, Hyderabad, Telangana, India",attraction_exact
+37,Qutb Shahi Tombs,Hyderabad,Telangana,17.3973713,78.4001622,"Nominatim:Qutb Shahi Tombs, Hyderabad, Telangana, India",attraction_exact
+38,Birla Mandir,Hyderabad,Telangana,17.4056977,78.4692594,"Nominatim:Birla Mandir, Hyderabad, Telangana, India",attraction_exact
+39,Chowmahalla Palace,Hyderabad,Telangana,17.3575817,78.4717055,"Nominatim:Chowmahalla Palace, Hyderabad, Telangana, India",attraction_exact
+40,Nehru Zoological Park,Hyderabad,Telangana,17.3514419,78.4455598,"Nominatim:Nehru Zoological Park, Hyderabad, Telangana, India",attraction_exact
+41,Lumbini Park,Hyderabad,Telangana,17.4097139,78.4728234,"Nominatim:Lumbini Park, Hyderabad, Telangana, India",attraction_exact
+42,Victoria Memorial,Kolkata,West Bengal,22.5449558,88.3425545,"Nominatim:Victoria Memorial, Kolkata, West Bengal, India",attraction_exact
+43,Howrah Bridge,Kolkata,West Bengal,22.5850528,88.3469761,"Nominatim:Howrah Bridge, Kolkata, West Bengal, India",attraction_exact
+44,Indian Museum,Kolkata,West Bengal,22.5575863,88.351027,"Nominatim:Indian Museum, Kolkata, West Bengal, India",attraction_exact
+45,Dakshineswar Kali Temple,Kolkata,West Bengal,22.654827,88.3575776,"Nominatim:Dakshineswar Kali Temple, Kolkata, West Bengal, India",attraction_exact
+46,Kalighat Kali Temple,Kolkata,West Bengal,22.520211,88.3420596,"Nominatim:Kalighat Kali Temple, Kolkata, West Bengal, India",attraction_exact
+47,Eden Gardens,Kolkata,West Bengal,22.5645875,88.3432506,"Nominatim:Eden Gardens, Kolkata, West Bengal, India",attraction_exact
+48,Alipore Zoological Gardens,Kolkata,West Bengal,22.535913,88.332053,"Wikipedia:Zoological Garden, Alipore",attraction_exact
+49,Science City Kolkata,Kolkata,West Bengal,22.5400604,88.3958472,"Nominatim:Science City Kolkata, Kolkata, West Bengal, India",attraction_exact
+50,Belur Math,Kolkata,West Bengal,22.6323298,88.3564507,"Nominatim:Belur Math, Kolkata, West Bengal, India",attraction_exact
+51,Marble Palace,Kolkata,West Bengal,22.582378,88.360143,Wikipedia:Marble Palace (Kolkata),attraction_exact
+66,Sabarmati Ashram,Ahmedabad,Gujarat,23.0601652,72.5806382,"Nominatim:Sabarmati Ashram, Ahmedabad, Gujarat, India",attraction_exact
+68,Gir National Park,Junagadh,Gujarat,21.0915475,70.8086344,"Nominatim:Gir National Park, Junagadh, Gujarat, India",attraction_exact
+70,Laxmi Vilas Palace,Vadodara,Gujarat,22.2939,73.1914,"Wikipedia:Lakshmi Vilas Palace, Vadodara",attraction_exact
+77,Kankaria Lake,Ahmedabad,Gujarat,23.006,72.6011,Wikipedia:Kankaria Lake,attraction_exact
+79,Hawa Mahal,Jaipur,Rajasthan,26.9239,75.8267,Wikipedia:Hawa Mahal,attraction_exact
+80,City Palace,Udaipur,Rajasthan,24.5760597,73.6835668,"Nominatim:City Palace, Udaipur, Rajasthan, India",attraction_exact
+83,Pushkar Lake,Pushkar,Rajasthan,26.487652,74.555922,Wikipedia:Pushkar Fair,attraction_exact
+85,Mehrangarh Fort,Jodhpur,Rajasthan,26.29805556,73.01888889,Wikipedia:Mehrangarh,attraction_exact
+88,Junagarh Fort,Bikaner,Rajasthan,28.0223479,73.318133,"Nominatim:Junagarh Fort, Bikaner, Rajasthan, India",attraction_exact
+89,Amber Fort,Jaipur,Rajasthan,26.98333333,75.86666667,"Wikipedia:Amber, India",attraction_exact
+90,Jaigarh Fort,Jaipur,Rajasthan,26.9859,75.8507,Wikipedia:Jaigarh Fort,attraction_exact
+91,Lake Pichola,Udaipur,Rajasthan,24.5696218,73.6721833,"Nominatim:Lake Pichola, Udaipur, Rajasthan, India",attraction_exact
+92,Golden Temple (Harmandir Sahib),Amritsar,Punjab,31.6199787,74.8765281,"Nominatim:Golden Temple (Harmandir Sahib), Amritsar, Punjab, India",attraction_exact
+93,Jallianwala Bagh,Amritsar,Punjab,31.6208538,74.8801304,"Nominatim:Jallianwala Bagh, Amritsar, Punjab, India",attraction_exact
+94,Wagah Border,Amritsar,Punjab,31.60464,74.5731,Wikipedia:Attari–Wagah border ceremony,attraction_exact
+95,Rock Garden,Chandigarh,Punjab,30.7531959,76.8066302,"Nominatim:Rock Garden, Chandigarh, India",attraction_exact
+98,Fort Kochi,Kochi,Kerala,9.967569,76.2421901,"Nominatim:Fort Kochi, Kochi, Kerala, India",attraction_exact
+109,Kerala Folklore Museum,Kochi,Kerala,9.93302,76.2991691,"Nominatim:Kerala Folklore Museum, Thevara, Ernakulam, India",attraction_exact
+110,Wonderla Amusement Park,Kochi,Kerala,10.0282322,76.3933817,"Nominatim:Wonderla, Pallikkara, Ernakulam, India",attraction_exact
+111,Mysore Palace,Mysore,Karnataka,12.3052197,76.6553846,"Nominatim:Mysore Palace, Mysore, Karnataka, India",attraction_exact
+123,Shaniwar Wada,Pune,Maharashtra,18.5193826,73.8553566,"Nominatim:Shaniwar Wada, Pune, Maharashtra, India",attraction_exact
+137,Sanchi Stupa,Bhopal,Madhya Pradesh,23.479223,77.739683,Wikipedia:Sanchi Stupa,attraction_exact
+138,Rajwada Palace,Indore,Madhya Pradesh,22.7184,75.8552,Wikipedia:Rajwada,attraction_exact
+139,Gwalior Fort,Gwalior,Madhya Pradesh,26.2303,78.1689,Wikipedia:Gwalior Fort,attraction_exact
+170,Har Ki Pauri,Haridwar,Uttarakhand,29.9566381,78.1708619,"Nominatim:Har Ki Pauri, Haridwar, Uttarakhand, India",attraction_exact
+181,Taj Mahal,Agra,Uttar Pradesh,27.1750075,78.0421013,"Nominatim:Taj Mahal, Agra, Uttar Pradesh, India",attraction_exact
+182,Kashi Vishwanath Temple,Varanasi,Uttar Pradesh,25.3108219,83.0106679,"Nominatim:Kashi Vishwanath Temple, Varanasi, Uttar Pradesh, India",attraction_exact
+183,Bara Imambara,Lucknow,Uttar Pradesh,26.8696584,80.9135101,"Nominatim:Bara Imambara, Lucknow, India",attraction_exact
+189,Dhamek Stupa,Sarnath,Uttar Pradesh,25.3808,83.0245,Wikipedia:Dhamek Stupa,attraction_exact
+190,Buland Darwaza,Fatehpur Sikri,Uttar Pradesh,27.09444444,77.66277778,Wikipedia:Buland Darwaza,attraction_exact
+195,Dal Lake,Srinagar,Jammu And Kashmir,34.12,74.87,Wikipedia:Dal Lake,attraction_exact
+212,Kirti Mandir,Porbandar,Gujarat,21.64111111,69.60055556,"Wikipedia:Kirti Mandir, Porbandar",attraction_exact
+236,Marina Beach,Chennai,Tamil Nadu,13.05418,80.28368,Wikipedia:Marina Beach,attraction_exact
+287,Promenade Beach,Puducherry,Puducherry,11.9325,79.83583333,Wikipedia:Promenade Beach,attraction_exact
+288,Auroville,Auroville,Puducherry,12.00694444,79.81055556,Wikipedia:Auroville,attraction_exact
+289,Paradise Beach,Puducherry,Puducherry,11.8747,79.8157,Wikipedia:Eden Beach Puducherry,attraction_exact
+298,Mahabodhi Temple,Bodh Gaya,Bihar,24.696,84.9912,"Wikipedia:Vajrasana, Bodh Gaya",attraction_exact
+305,Gurudwara Bangla Sahib,New Delhi,Delhi,28.6267,77.2089,Wikipedia:Gurdwara Bangla Sahib,attraction_exact
+309,Wonderla Amusement Park,Bengaluru,Karnataka,12.8345535,77.4000357,"Nominatim:Wonderla Amusement Park, Bengaluru, Karnataka, India",attraction_exact
+311,Orion Mall,Bengaluru,Karnataka,13.0103379,77.5549593,"Nominatim:Orion Mall, Bengaluru, Karnataka, India",attraction_exact
+312,Inorbit Mall Cyberabad,Hyderabad,Telangana,17.4345546,78.3866982,"Nominatim:Inorbit Mall Cyberabad, Hyderabad, Telangana, India",attraction_exact
+313,Jama Masjid,New Delhi,Delhi,28.6507,77.2334,"Wikipedia:Jama Masjid, Delhi",attraction_exact
+316,Phoenix Palassio,Lucknow,Uttar Pradesh,26.8087716,81.0127929,"Nominatim:Phoenix Palassio, Lucknow, Uttar Pradesh, India",attraction_exact
+317,LuLu International Shopping Mall,Kochi,Kerala,10.0272185,76.3078873,"Nominatim:LuLu International Shopping Mall, Kochi, Kerala, India",attraction_exact
+318,Rail Museum,New Delhi,Delhi,28.5847268,77.1811827,"Nominatim:Rail Museum, New Delhi, Delhi, India",attraction_exact
+321,Agra Fort,Agra,Uttar Pradesh,27.1798258,78.0208223,"Nominatim:Agra Fort, Agra, Uttar Pradesh, India",attraction_exact
+323,City Palace,Jaipur,Rajasthan,26.9262096,75.8238346,"Nominatim:City Palace, Jaipur, Rajasthan, India",attraction_exact
+324,Albert Hall Museum,Jaipur,Rajasthan,26.9116927,75.8195024,"Nominatim:Albert Hall Museum, Jaipur, Rajasthan, India",attraction_exact
